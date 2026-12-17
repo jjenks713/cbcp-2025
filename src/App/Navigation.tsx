@@ -12,7 +12,7 @@ import { useShopEnabled } from '../hooks/use-shop-link';
 import { useCart } from '../lib/cart-context';import CartDrawer from '../Features/Shop/CartDrawer';
 import ItemDrawer from '../Features/Shop/ItemDrawer';
 import { useAuth, hasRole, type AuthUser } from '../lib/auth-context';
-import { ETSY_SHOP_URL } from '../lib/links';
+import { EXTERNAL_SHOP_URL } from '../lib/links';
 import { scrollToTopAndReset } from '../lib/scrollReset';
 
 type NavLink = { label: string; path: string; external?: boolean };
@@ -25,10 +25,10 @@ const SITE_LINKS: NavLink[] = [
     { label: 'About', path: '/#meet-the-artist' },
 ];
 
-// The in-app shop while the hide-cbcp-shop flag is off; Etsy otherwise
+// The in-app shop while the hide-cbcp-shop flag is off; the external store otherwise
 // (including before LaunchDarkly has loaded, since the flag defaults to hidden).
 const shopLink = (shopEnabled: boolean): NavLink =>
-    shopEnabled ? { label: 'Shop', path: '/shop' } : { label: 'Shop', path: ETSY_SHOP_URL, external: true };
+    shopEnabled ? { label: 'Shop', path: '/shop' } : { label: 'Shop', path: EXTERNAL_SHOP_URL, external: true };
 
 // Nav labels show as written ("Home", "Log Out"), not the buttons' default all caps.
 const LINK_SX = { textTransform: 'none' } as const;

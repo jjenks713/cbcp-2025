@@ -18,8 +18,7 @@ const SOCIALS = [
   { id: '1', name: 'Instagram', icon: Instagram },
   // No MUI icon for TikTok's logo - closest conceptual stand-in available.
   { id: '2', name: 'TikTok', icon: Videocam },
-  // No MUI icon for Etsy's logo either - it's literally where the shop lives.
-  { id: '3', name: 'Etsy', icon: ShoppingBag },
+  { id: '3', name: 'Shop', icon: ShoppingBag },
   { id: '4', name: 'Pinterest', icon: Pinterest },
   { id: '5', name: 'Facebook', icon: Facebook },
   { id: '6', name: 'Twitter / X', icon: X },

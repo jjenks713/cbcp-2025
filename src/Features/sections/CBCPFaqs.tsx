@@ -25,7 +25,7 @@ const FALLBACK_FAQS = [
   {
     id: '2',
     question: 'Where can I find your socials?',
-    answer: "You can find Creepy But Cute Press on Instagram, TikTok, Etsy, and Pinterest. Links are in the header and footer — follow along for new work, behind-the-scenes content, restocks, and flash sales.",
+    answer: "You can find Creepy But Cute Press on Instagram, TikTok, and Pinterest. Links are in the header and footer — follow along for new work, behind-the-scenes content, restocks, and flash sales.",
   },
   {
     id: '3',
