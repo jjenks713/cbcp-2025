@@ -123,7 +123,7 @@ function ShopCard({ product, index }: { product: typeof FALLBACK_PRODUCTS[number
   const { name, icon, content, path } = product;
   const color = COLORS[index % COLORS.length];
   const ShopIcon = SHOP_ICONS[icon] ?? DEFAULT_SHOP_ICON;
-  // This category in the in-app shop, or Etsy while the shop is hidden.
+  // This category in the in-app shop, or the external store while the shop is hidden.
   const shopLink = useShopLink(path);
 
   return (

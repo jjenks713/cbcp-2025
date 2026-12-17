@@ -20,7 +20,7 @@ import ShoppingBagIcon from '@mui/icons-material/ShoppingBag';
 
 import { bgGradient } from '../../Theme/css';
 import { MotionViewport, varFade, varTranEnter } from '../../components/animate';
-import { ETSY_SHOP_URL } from '../../lib/links';
+import { EXTERNAL_SHOP_URL } from '../../lib/links';
 
 const StyledInput = styled((props: TextFieldProps) => <TextField fullWidth {...props} />)(
   ({ theme }) => ({
@@ -154,8 +154,8 @@ export default function CBCPContact() {
               sx={{ color: 'common.white' }}
             >
               <ShoppingBagIcon sx={{ fontSize: 24, mr: 2 }} />
-              <Link color="inherit" href={ETSY_SHOP_URL} target="_blank" rel="noopener">
-                etsy.com/shop/creepybutcutepress
+              <Link color="inherit" href={EXTERNAL_SHOP_URL} target="_blank" rel="noopener">
+                creepybutcutepress.mayhem.my
               </Link>
             </Stack>
           </Box>

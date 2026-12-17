@@ -86,7 +86,7 @@ export default function CBCPHero() {
               justifyContent={{ xs: 'center', md: 'unset' }}
               sx={{ mt: 5 }}
             >
-              {/* In-app shop when the hide-cbcp-shop flag is off, Etsy otherwise. */}
+              {/* In-app shop when the hide-cbcp-shop flag is off, the external store otherwise. */}
               <Button
                 {...shopLink}
                 variant="contained"
